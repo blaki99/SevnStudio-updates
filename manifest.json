@@ -3,28 +3,23 @@
     "app":  "SevnStudio",
     "minimumVersion":  "0.0.0",
     "latest":  {
-                   "version":  "1.0.0",
-                   "publishedAt":  "2026-11-27",
+                   "version":  "1.0.1",
+                   "publishedAt":  "2026-11-28",
                    "notes":  [
-                                 "Pierwsza pełna wersja SevnStudio.",
-                                 "Domyślny bot SevnCore — działa od razu, bez zakładania własnego konta bota.",
-                                 "Komendy własne z aliasami, zmiennymi, cooldownami i uprawnieniami oraz wiadomości czasowe.",
-                                 "Waluta kanału za oglądanie i czat, ranking oraz gry: ruletka, slots, jackpot i raffle.",
-                                 "Sklep z nagrodami za walutę, z alertem w OBS i historią zakupów.",
-                                 "Alerty za follow, suby, bitsy i rajdy oraz shoutout z klipem.",
-                                 "Moderacja: filtry wulgaryzmów (PL/EN), linki, caps i stopniowane kary.",
-                                 "Giveaway z czatem zwycięzcy, biletami za punkty kanału i kołem fortuny.",
-                                 "Song request z YouTube po tytule lub linku, playlista zapasowa i nakładka „Teraz gra” w pięciu stylach.",
-                                 "Nakładki OBS: czat, alerty i song request.",
-                                 "Profil kanału na blakii.pl (komenda !komendy): ranking, sklep, komendy, kolejka i statystyki czatu.",
-                                 "Analityka streamów i czatu.",
-                                 "Pulpit z czatem na żywo, czyszczeniem czatu i ustawieniami (tryb powolny, followersi, subskrybenci).",
-                                 "Chowanie do zasobnika i okno nowej wersji z wyborem: aktualizuj albo pomiń."
+                                 "Komendy sterujące streamem: !title, !game oraz !settitle i !setgame dla moderatorów.",
+                                 "Nowe komendy: !uptime, !followage, !clip (tworzy klip) i !poll (ankieta Twitcha).",
+                                 "Liczniki kanału (np. zgony, wygrane) — komenda !licznik i zarządzanie w aplikacji.",
+                                 "Dużo nowych zmiennych w komendach i wiadomościach: {random.user}, {title}, {game}, {uptime}, {viewers}, {followage}, {points}, {time}, {date}, {math}, {repeat}, {8ball} i liczniki {counter:nazwa}.",
+                                 "Warunki w komendach: {if:warunek|tak|nie}.",
+                                 "Nowa strona „Zmienne” w sekcji Czat z pełną ściągą i przykładami.",
+                                 "Ustawienia czatu na Pulpicie: tryb powolny, tylko followersi lub subskrybenci, tylko emotki.",
+                                 "Przycisk „Wyczyść czat” na Pulpicie.",
+                                 "Okno: własne przyciski, chowanie do zasobnika po zamknięciu, okno nowej wersji i zapamiętywanie pozycji."
                              ],
                    "installer":  {
-                                     "url":  "https://github.com/blaki99/SevnStudio-updates/releases/download/v1.0.0/SevnStudio-Setup-1.0.0.exe",
-                                     "sha256":  "fa64444d8c1cbd60ccdce4671e7426ab2947555d9f1be055bfddb414ab122191",
-                                     "size":  102298418
+                                     "url":  "https://github.com/blaki99/SevnStudio-updates/releases/download/v1.0.1/SevnStudio-Setup-1.0.1.exe",
+                                     "sha256":  "39dfa90b46b35240f9320cb4909e362f83f9bc31229984737ee0221b4c2c6f96",
+                                     "size":  102309112
                                  }
                }
 }
