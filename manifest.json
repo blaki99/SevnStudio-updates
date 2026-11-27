@@ -3,23 +3,16 @@
     "app":  "SevnStudio",
     "minimumVersion":  "0.0.0",
     "latest":  {
-                   "version":  "1.0.1",
+                   "version":  "1.0.2",
                    "publishedAt":  "2026-11-28",
                    "notes":  [
-                                 "Komendy sterujące streamem: !title, !game oraz !settitle i !setgame dla moderatorów.",
-                                 "Nowe komendy: !uptime, !followage, !clip (tworzy klip) i !poll (ankieta Twitcha).",
-                                 "Liczniki kanału (np. zgony, wygrane) — komenda !licznik i zarządzanie w aplikacji.",
-                                 "Dużo nowych zmiennych w komendach i wiadomościach: {random.user}, {title}, {game}, {uptime}, {viewers}, {followage}, {points}, {time}, {date}, {math}, {repeat}, {8ball} i liczniki {counter:nazwa}.",
-                                 "Warunki w komendach: {if:warunek|tak|nie}.",
-                                 "Nowa strona „Zmienne” w sekcji Czat z pełną ściągą i przykładami.",
-                                 "Ustawienia czatu na Pulpicie: tryb powolny, tylko followersi lub subskrybenci, tylko emotki.",
-                                 "Przycisk „Wyczyść czat” na Pulpicie.",
-                                 "Okno: własne przyciski, chowanie do zasobnika po zamknięciu, okno nowej wersji i zapamiętywanie pozycji."
+                                 "Instalator pozwala teraz wybrać folder, w którym zainstaluje SevnStudio.",
+                                 "Nowa opcja „Uruchamiaj z Windowsem” (w tle, do zasobnika) w Ustawieniach › Ogólne."
                              ],
                    "installer":  {
-                                     "url":  "https://github.com/blaki99/SevnStudio-updates/releases/download/v1.0.1/SevnStudio-Setup-1.0.1.exe",
-                                     "sha256":  "39dfa90b46b35240f9320cb4909e362f83f9bc31229984737ee0221b4c2c6f96",
-                                     "size":  102309112
+                                     "url":  "https://github.com/blaki99/SevnStudio-updates/releases/download/v1.0.2/SevnStudio-Setup-1.0.2.exe",
+                                     "sha256":  "bebfe1d6dc4aebcb07591698c18992a66d2adbc74abb83547790f33b1bb7459b",
+                                     "size":  102372026
                                  }
                }
 }
