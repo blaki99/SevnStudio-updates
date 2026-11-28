@@ -3,16 +3,20 @@
     "app":  "SevnStudio",
     "minimumVersion":  "0.0.0",
     "latest":  {
-                   "version":  "1.0.2",
+                   "version":  "1.0.3",
                    "publishedAt":  "2026-11-28",
                    "notes":  [
-                                 "Instalator pozwala teraz wybrać folder, w którym zainstaluje SevnStudio.",
-                                 "Nowa opcja „Uruchamiaj z Windowsem” (w tle, do zasobnika) w Ustawieniach › Ogólne."
+                                 "Strona Komendy podzielona na „Twoje komendy” i „Komendy wbudowane”.",
+                                 "Komendy wbudowane (!title, !game, !settitle, !setgame, !uptime, !watchtime, !followage, !points) można edytować — nazwę, aliasy, włączenie, a „odczytowe” też tekst odpowiedzi; nie można ich usunąć.",
+                                 "Nowa komenda !watchtime — łączny czas oglądania widza.",
+                                 "Zarządzanie komendami z czatu: !cmd / !komenda / !komendy z dodaj, edytuj, usuń oraz alias (np. !komenda alias !discord dc).",
+                                 "Nowy system poziomów i stażu: widzowie zdobywają poziomy za obecność na streamie (osobno od SevnCoins) — komendy !poziom, !level i !poziom top oraz zakładka Ekonomia › Poziomy z rankingiem.",
+                                 "Nowe zmienne w komendach: {watchtime}, {level}, {staz}."
                              ],
                    "installer":  {
-                                     "url":  "https://github.com/blaki99/SevnStudio-updates/releases/download/v1.0.2/SevnStudio-Setup-1.0.2.exe",
-                                     "sha256":  "bebfe1d6dc4aebcb07591698c18992a66d2adbc74abb83547790f33b1bb7459b",
-                                     "size":  102372026
+                                     "url":  "https://github.com/blaki99/SevnStudio-updates/releases/download/v1.0.3/SevnStudio-Setup-1.0.3.exe",
+                                     "sha256":  "bf4d117998e88c233b226c831112d74e84f2ea4f1d06d167dd764f4582bf6650",
+                                     "size":  102379890
                                  }
                }
 }
