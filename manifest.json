@@ -3,18 +3,16 @@
     "app":  "SevnStudio",
     "minimumVersion":  "0.0.0",
     "latest":  {
-                   "version":  "1.0.4",
-                   "publishedAt":  "2026-11-28",
+                   "version":  "1.0.5",
+                   "publishedAt":  "2026-11-29",
                    "notes":  [
-                                 "Strona Komendy: przełącznik „Komendy podstawowe” i „Komendy własne” — czytelniejszy podział.",
-                                 "Poprawki wyglądu: karty w parach mają równą wysokość, przyciski są lepiej rozmieszczone (na dole kart, odsunięte od tekstu).",
-                                 "Strona Zmienne: czytelniejszy układ listy zmiennych.",
-                                 "Jaśniejsze etykiety przy nazwie waluty w ustawieniach ekonomii."
+                                 "Import czasu oglądania (watchtime) ze StreamElements — w Ekonomia › Ustawienia. Przenosi dotychczasowy czas oglądania widzów, żeby nie zaczynać od zera. Nie zmienia sald waluty.",
+                                 "Profil streamera na blakii.pl pokazuje teraz wszystkie komendy podstawowe (!title, !game, !uptime, !watchtime, !followage, !points, !poziom i inne) z aktualnymi nazwami."
                              ],
                    "installer":  {
-                                     "url":  "https://github.com/blaki99/SevnStudio-updates/releases/download/v1.0.4/SevnStudio-Setup-1.0.4.exe",
-                                     "sha256":  "85f85db305ac28a3d254c965e1fc95c4404f3ec0205b6c023d38a1b85b554eb8",
-                                     "size":  102380353
+                                     "url":  "https://github.com/blaki99/SevnStudio-updates/releases/download/v1.0.5/SevnStudio-Setup-1.0.5.exe",
+                                     "sha256":  "63bfa8b132cab6b36e679406af8a07f74f079ced90160f9e7f133ff44b082088",
+                                     "size":  102382088
                                  }
                }
 }
