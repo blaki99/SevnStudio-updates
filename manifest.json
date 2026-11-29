@@ -3,16 +3,20 @@
     "app":  "SevnStudio",
     "minimumVersion":  "0.0.0",
     "latest":  {
-                   "version":  "1.0.5",
+                   "version":  "1.0.6",
                    "publishedAt":  "2026-11-29",
                    "notes":  [
-                                 "Import czasu oglądania (watchtime) ze StreamElements — w Ekonomia › Ustawienia. Przenosi dotychczasowy czas oglądania widzów, żeby nie zaczynać od zera. Nie zmienia sald waluty.",
-                                 "Profil streamera na blakii.pl pokazuje teraz wszystkie komendy podstawowe (!title, !game, !uptime, !watchtime, !followage, !points, !poziom i inne) z aktualnymi nazwami."
+                                 "Gotowe presety zabaw w komendach — dodaj jednym kliknięciem gotowce jak !hug, !kiss, !fmk, !ship czy !rizz (Komendy › Gotowe zabawy). Losują widza z czatu, a przy !fmk/!ship każde miejsce dostaje innego.",
+                                 "Komenda !followage pokazuje teraz staż obserwacji także w dniach i w ładniejszej formie z emoji.",
+                                 "Komenda !watchtime ma czytelniejszą odpowiedź z emoji.",
+                                 "Wiadomości alertów (follow, sub, raid, cheer i inne) w nowym, ładniejszym stylu z emoji.",
+                                 "Gry ekonomii (!ruletka, !slots...) nie odpowiadają już, gdy komenda jest na cooldownie — koniec spamu na czacie przy zbyt szybkim powtarzaniu (dotyczy zarówno globalnego, jak i osobistego odstępu).",
+                                 "W grach ekonomii możesz obstawiać część salda: all, half albo procent (np. !ruletka all, !ruletka 30%, !ruletka half). „all\" wchodzi all-in, pomijając maksymalną stawkę."
                              ],
                    "installer":  {
-                                     "url":  "https://github.com/blaki99/SevnStudio-updates/releases/download/v1.0.5/SevnStudio-Setup-1.0.5.exe",
-                                     "sha256":  "63bfa8b132cab6b36e679406af8a07f74f079ced90160f9e7f133ff44b082088",
-                                     "size":  102382088
+                                     "url":  "https://github.com/blaki99/SevnStudio-updates/releases/download/v1.0.6/SevnStudio-Setup-1.0.6.exe",
+                                     "sha256":  "6b9d75bde3ddf7e3bfab0b774baaf9233e4352d8d6afce0f5f61e8ca603419c3",
+                                     "size":  102383740
                                  }
                }
 }
