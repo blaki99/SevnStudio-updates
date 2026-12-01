@@ -3,20 +3,22 @@
     "app":  "SevnStudio",
     "minimumVersion":  "0.0.0",
     "latest":  {
-                   "version":  "1.0.6",
-                   "publishedAt":  "2026-11-29",
+                   "version":  "1.0.7",
+                   "publishedAt":  "2026-12-01",
                    "notes":  [
-                                 "Gotowe presety zabaw w komendach — dodaj jednym kliknięciem gotowce jak !hug, !kiss, !fmk, !ship czy !rizz (Komendy › Gotowe zabawy). Losują widza z czatu, a przy !fmk/!ship każde miejsce dostaje innego.",
-                                 "Komenda !followage pokazuje teraz staż obserwacji także w dniach i w ładniejszej formie z emoji.",
-                                 "Komenda !watchtime ma czytelniejszą odpowiedź z emoji.",
-                                 "Wiadomości alertów (follow, sub, raid, cheer i inne) w nowym, ładniejszym stylu z emoji.",
-                                 "Gry ekonomii (!ruletka, !slots...) nie odpowiadają już, gdy komenda jest na cooldownie — koniec spamu na czacie przy zbyt szybkim powtarzaniu (dotyczy zarówno globalnego, jak i osobistego odstępu).",
-                                 "W grach ekonomii możesz obstawiać część salda: all, half albo procent (np. !ruletka all, !ruletka 30%, !ruletka half). „all\" wchodzi all-in, pomijając maksymalną stawkę."
+                                 "Kopia zapasowa (Ustawienia › Kopia zapasowa): aplikacja raz dziennie sama zapisuje kopię sald, komend, sklepu, ustawień i plików alertów w wybranym folderze — najlepiej na innym dysku albo w OneDrive. Do tego ręczny zapis i wczytanie kopii, np. przy przenosinach na nowy komputer.",
+                                 "Zakłady o przebieg streamu (Ekonomia › Zakłady): pytanie z 2–4 odpowiedziami, widzowie obstawiają !obstaw 1 500 (też all, half, %), a wygrani dzielą całą pulę proporcjonalnie do stawek. Moderator może prowadzić zakład z czatu komendą !zaklad.",
+                                 "Pojedynki (Ekonomia › Pojedynki): !duel @nick 500 — wyzwany przyjmuje !akceptuj albo odmawia !odrzuc, zwycięzca bierze obie stawki.",
+                                 "Cele w OBS (Nakładki OBS › Cele w OBS): paski postępu followów i subów z liczbami z Twitcha, aktualizowane na żywo, z ogłoszeniem na czacie po osiągnięciu celu.",
+                                 "Sklep: nowa kolejka „Do realizacji” — kupione nagrody czekają na Ciebie z przyciskami „Zrobione” i „Zwróć monety”.",
+                                 "Moderacja: filtr spamu emotek, nowy krok kary „Tylko ostrzeżenie” (np. ostrzeżenie → timeout → ban) i dziennik kar, który zostaje po ponownym uruchomieniu.",
+                                 "Raport po streamie (Analityka › Stream): imiona nowych followerów, szczyt aktywności czatu, wykres czatu w czasie i najaktywniejsi na czacie — z powiadomieniem, gdy stream się skończy.",
+                                 "Poprawka: przycisk „Wyczyść czat” na pulpicie znowu działa."
                              ],
                    "installer":  {
-                                     "url":  "https://github.com/blaki99/SevnStudio-updates/releases/download/v1.0.6/SevnStudio-Setup-1.0.6.exe",
-                                     "sha256":  "6b9d75bde3ddf7e3bfab0b774baaf9233e4352d8d6afce0f5f61e8ca603419c3",
-                                     "size":  102383740
+                                     "url":  "https://github.com/blaki99/SevnStudio-updates/releases/download/v1.0.7/SevnStudio-Setup-1.0.7.exe",
+                                     "sha256":  "72602b619a8dffa3985e88696a6bd6d685c9363cf94f6500052aed5fcdc80e0f",
+                                     "size":  102410009
                                  }
                }
 }
